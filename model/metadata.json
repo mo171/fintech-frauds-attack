@@ -1,0 +1,51 @@
+{
+  "model_version": "v3.0.0",
+  "trained_at": "2026-03-20 20:31:00",
+  "best_threshold": 0.5507,
+  "scale_pos_weight": 18.83,
+  "roc_auc": 0.8401,
+  "weights": {
+    "w1_xgb": 0.6,
+    "w2_iso": 0.3,
+    "w3_rules": 0.1
+  },
+  "risk_bands": {
+    "LOW": "0\u201339",
+    "MEDIUM": "40\u201369",
+    "HIGH": "70\u2013100"
+  },
+  "scale_cols": [
+    "Transaction_Amount",
+    "Account_Balance",
+    "Age",
+    "tx_hour",
+    "tx_day",
+    "tx_month",
+    "tx_weekday"
+  ],
+  "feature_columns": [
+    "Gender",
+    "Age",
+    "State",
+    "City",
+    "Bank_Branch",
+    "Account_Type",
+    "Transaction_Amount",
+    "Transaction_Type",
+    "Merchant_Category",
+    "Account_Balance",
+    "Transaction_Device",
+    "Transaction_Location",
+    "Device_Type",
+    "Transaction_Currency",
+    "tx_hour",
+    "tx_day",
+    "tx_month",
+    "tx_weekday",
+    "tx_is_night"
+  ],
+  "iso_score_range": {
+    "min": -0.048974,
+    "max": 0.132479
+  }
+}
